@@ -1,0 +1,44 @@
+{
+  "schema": "nutz-bundle/1",
+  "chainId": "4663",
+  "token": "0x5a8e6bb390b51978b0cea029a070cfcdd495138e",
+  "distributor": "0x95d876590611bf31c17ef97238c856579168ae64",
+  "devWallet": "0xd21eb272f4f8435c884cb8e0578f959d3ff83ed2",
+  "epochId": "499223",
+  "window": {
+    "start": "1797202800",
+    "end": "1797206400"
+  },
+  "endBlock": {
+    "number": "137433795",
+    "hash": "0x79b71e54022e2c6fa0d7fefb66f3298b0578d2ed361c996450c9c0616bb82e9d"
+  },
+  "finality": "safe",
+  "funded": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "carryIn": [
+    "5",
+    "5",
+    "5",
+    "5",
+    "5"
+  ],
+  "carryFrom": "carryOut of epoch 498914 + the funding of 308 skipped Epochs",
+  "excludedSetHash": "0x99aa5004991f7fcbecfe6109080b406380141347d30cde2e5b7cc216e1403fac",
+  "excludedCount": "7",
+  "totalWeight": "8397117552447735445806745842500",
+  "holders": "0",
+  "indexer": {
+    "version": "v0.8.9",
+    "commit": "e348369"
+  },
+  "nutzVerify": {
+    "version": "v0.7.0"
+  },
+  "computedAt": "2026-12-14T00:12:20Z"
+}
